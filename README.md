@@ -1,0 +1,1 @@
+# Golden Hour Outdoor Living — Full Site\n\nNext.js + Tailwind site with hero, services, portfolio (photos), testimonials, and a working FormSubmit quote form. Deploy on Vercel.
